@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-pink: #FFB6C1;
+  --light-pink: #FFE4E1;
+  --primary-white: #FFFFFF;
+  --accent-teal: #20B2AA;
+  --light-teal: #7FFFD4;
+  --neutral-gray: #F5F5F5;
+  --dark-gray: #666666;
+}
+
+body {
+  @apply bg-primary-light-pink text-neutral-dark-gray;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent-teal text-white px-6 py-3 rounded-pill font-medium hover:bg-accent-light-teal transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-primary-white text-neutral-dark-gray px-6 py-3 rounded-pill font-medium border-2 border-neutral-gray hover:border-accent-teal transition-colors;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-md p-4;
+  }
+
+  .tab-active {
+    @apply bg-accent-teal text-white;
+  }
+
+  .tab-inactive {
+    @apply bg-white text-neutral-dark-gray;
+  }
+}
